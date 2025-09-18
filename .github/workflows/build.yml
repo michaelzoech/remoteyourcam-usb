@@ -53,7 +53,7 @@ jobs:
           -keystore release.keystore \
           -storepass ${{ secrets.SIGNING_KEYSTORE_PASSWORD }} \
           -keypass ${{ secrets.SIGNING_KEY_PASSWORD }} \
-          -dname "CN=Your Name, OU=Your Team, O=Your Company, L=Your City, S=Your State, C=KR"
+          -dname "CN=channel101, OU=treeentertainment, O=treeentertainment, L=seoul, S=seoul, C=KR"
 
     - name: Build APK
       run: ./gradlew assembleRelease
